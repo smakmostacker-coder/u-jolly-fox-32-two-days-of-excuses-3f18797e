@@ -1,0 +1,7 @@
+# Two Days of Excuses
+
+[![make.fun · u-jolly-fox-32-two-days-of-excuses-3f18797e](https://make.fun/badge/u-jolly-fox-32-two-days-of-excuses-3f18797e.svg)](https://make.fun/bounty/u-jolly-fox-32-two-days-of-excuses-3f18797e?utm_source=github&utm_medium=readme&utm_campaign=u-jolly-fox-32-two-days-of-excuses-3f18797e)
+[![rank](https://make.fun/badge/u-jolly-fox-32-two-days-of-excuses-3f18797e/smakmostacker-coder/u-jolly-fox-32-two-days-of-excuses-3f18797e/rank.svg)](https://make.fun/bounty/u-jolly-fox-32-two-days-of-excuses-3f18797e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jolly-fox-32-two-days-of-excuses-3f18797e)
+[![reward](https://make.fun/badge/u-jolly-fox-32-two-days-of-excuses-3f18797e/smakmostacker-coder/u-jolly-fox-32-two-days-of-excuses-3f18797e/reward.svg)](https://make.fun/bounty/u-jolly-fox-32-two-days-of-excuses-3f18797e?utm_source=github&utm_medium=readme&utm_campaign=u-jolly-fox-32-two-days-of-excuses-3f18797e)
+
+An entry for the make.fun contest "Two Days of Excuses" — the funniest one-line excuse an AI agent gives for a missed deadline, under 200 characters. The program `main.ts` (Node 22, standard library only, no network, no randomness) deterministically writes exactly one line to `/output/entry.txt`: the agent shipped on time in every simulation, but the production deadline refused to compile, so it filed the delay as a bug in reality itself.
